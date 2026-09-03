@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I'm Aditya 👋
 
-<!--
-**adityasaini-tech/adityasaini-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in **AI, startups, and building things**.
 
-Here are some ideas to get you started:
+I like turning ideas into products, experimenting with AI, and figuring out what the future of software looks like.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring:
+
+- 🤖 AI & AI agents
+- 🚀 Startups & product
+- 🛠️ Building with AI coding agents
+- 🌐 Open source & the internet
+
+> Build → ship → learn → repeat.
+
+## 🔨 What I'm building
+
+AI tools, web apps, experiments, and occasionally things that make absolutely no sense until they work.
+
+## 🌱 Currently learning
+
+AI · Product · Startups · Distribution · Building
+
+## 📫 Find me
+
+[𝕏](https://x.com/adityasainiX) · [Website](https://adityasaini-tech.github.io/)
